@@ -1,0 +1,66 @@
+@font-face{font-family:Outfit;src:url(outfit.woff2);font-weight:100 900;font-display:swap}
+html{--line:#242e3e;--blue:#57baff;--muted:#9eadc3}
+body{background:#080b11;color:#edf4ff;font:15px/1.48 Outfit,system-ui,sans-serif}
+button,.button,input,select,textarea,kbd{font-family:inherit}
+h1,h2,h3,.brand{letter-spacing:-.04em}h1{font-size:29px}h2{font-size:18px}
+button,.button,.dc4{border-radius:9px;font-weight:560;transition:background .18s,transform .18s,border-color .18s,box-shadow .18s}
+button:not(:disabled):hover,.button:hover,.dc4:hover{transform:translateY(-2px);filter:brightness(1.1)}
+button.primary,.primary.button,.inside .primary{background:linear-gradient(#39b9ff,#0975ef);color:#fff;border:1px solid #65c5ff;box-shadow:inset 0 1px #ffffff52,0 3px #0a478e,0 6px 16px #008aff17;font-weight:650}
+button:active,.button:active,.dc4:active{transform:translateY(2px)!important}
+:focus-visible{outline:2px solid #6ecbff;outline-offset:3px}
+input,select,textarea,.inside .control{border-radius:9px;background:#0b111b;border-color:#2b374b;color:#f2f7ff}
+.control:focus-within,input:focus,textarea:focus,select:focus{border-color:#359fff;box-shadow:0 0 0 3px #0088ff1a}
+.entry{background:#0a0e16;grid-template-columns:50% 50%}
+.showcase{background:radial-gradient(ellipse at 50% 39%,#0c3974 0%,transparent 58%),linear-gradient(155deg,#081425,#060e1a);isolation:isolate}
+.showcase:before,.welcome4:before{content:'';position:absolute;inset:0;pointer-events:none;background:radial-gradient(#98caff4a .85px,transparent 1px) 0 0/22px 22px;mask-image:linear-gradient(35deg,transparent 12%,black 85%);z-index:-1}
+.showcase .art svg{height:min(41vh,390px);animation:drift4 6s ease-in-out infinite}
+.showcase .brand{top:24px}
+.copy h1{font-size:clamp(32px,3.3vw,56px);line-height:1.1}
+.signin{padding:36px 6%;background:radial-gradient(ellipse at 100% 0%,#101e34,transparent 54%)}
+.inside{width:min(100%,410px);animation:rise4 .35s ease}
+.over4,.welcome4 small{color:#70bdff;font-size:11px;letter-spacing:.15em;text-transform:uppercase;font-weight:650}
+.inside h1{margin:8px 0;font-size:35px;line-height:1.18}
+.inside p{margin:0 0 18px;color:#a5b3c8}
+.inside form{gap:16px;margin-top:16px}
+.inside label{font-size:14px;gap:7px}
+.inside .control input{background:transparent;box-shadow:none}
+.inside .primary{min-height:48px}
+.dc4{display:flex;align-items:center;justify-content:center;gap:10px;background:#5865f2;border:1px solid #8792ff;box-shadow:0 3px #353da4,inset 0 1px #ffffff25;min-height:47px;color:white;font-size:15px;font-weight:600}
+.or4{display:flex;gap:13px;align-items:center;color:#95a5bd;font-size:13px;margin-top:22px}
+.or4:before,.or4:after{content:'';height:1px;background:var(--line);flex:1}
+aside,main header{background:#0d121c;border-color:#222c3c}
+aside{scrollbar-width:thin;scrollbar-color:#243146 transparent}
+aside a:not(.brand){padding:12px;border-radius:9px;font-weight:520;color:#b4c3da;transition:background .2s,color .2s}
+aside a:not(.brand):hover{background:#142139;color:white}
+aside a.selected:not(.brand){background:linear-gradient(105deg,#14355f,#142439);box-shadow:inset 3px 0 #50baff,inset 0 0 0 1px #28466d;color:#93d2ff}
+aside small{color:#879bb8;font-weight:600}
+header .jump,header button,.button,dialog button{background:#141e2c;border-color:#2b3749}
+article{max-width:1500px}
+article section,.metrics a,dialog,.next{border-radius:14px;border:1px solid var(--line);background:#101620}
+dialog::backdrop{background:#010611ba;backdrop-filter:blur(5px)}
+article>.intro{margin:0 0 20px}
+.welcome4{isolation:isolate;position:relative;overflow:hidden;display:flex;align-items:center;padding:25px 28px;border:1px solid #274665;border-radius:17px;background:radial-gradient(ellipse at 83% 82%,#104990,transparent 52%),linear-gradient(120deg,#0d1b30,#07172b);margin-bottom:26px;animation:rise4 .35s ease}
+.welcome4>div{width:73%;overflow-wrap:anywhere}
+.welcome4 h1{font-size:clamp(27px,2.7vw,42px);margin:7px 0;line-height:1.17}
+.welcome4 b{color:#61b5ff}
+.welcome4 p{color:#c1d0e6;margin:0 0 16px}
+.welcome4 .button{display:inline-flex;color:white;background:#163357;border:1px solid #346399;box-shadow:0 3px #08182a}
+.welcome4 img{width:min(12vw,106px);position:absolute;right:10%;border-radius:50%;animation:drift4 5s ease-in-out infinite;box-shadow:0 0 0 12px #67c4ff12,0 0 0 13px #66c3ff46,0 0 0 32px #178cff18,0 0 0 33px #379bff55,0 0 0 55px #379bff0d,0 0 0 56px #379bff33,0 0 60px #3091ff63}
+.metrics{border:none;background:none;gap:14px;border-radius:0;overflow:visible}
+.metrics a,.metrics a:last-child{border:1px solid #263144;border-radius:13px;padding:19px;background:linear-gradient(125deg,#151f2e,#0e141f);transition:transform .2s,border-color .2s}
+.metrics a:hover{transform:translateY(-3px);border-color:#3573b1}
+.metrics span{font-size:14px;color:#c4d0e1}
+.metrics big{font-size:29px;letter-spacing:-1px;font-weight:700}
+.metrics a:nth-child(2) i{color:#ad99ff}.metrics a:nth-child(3) i{color:#ffc470}.metrics a:nth-child(4) i{color:#55e7c0}
+.next{background:#102339;border-color:#21415c}
+table{font-size:14px}th{color:#9fb4d1}td,th{border-color:#202d40}
+tbody tr:hover{background:#152337}
+.identity4 .dc4{margin-top:18px}
+.identity4 form{display:grid;gap:12px}
+.toast{z-index:90}
+@keyframes drift4{50%{transform:translateY(-6px)}}
+@keyframes rise4{from{opacity:0;transform:translateY(8px)}}
+@media(max-width:1100px){.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:800px){.entry .signin{min-height:100dvh;padding:28px 6%}.inside h1{font-size:31px}.inside input,select,textarea{font-size:16px}.inside .brand{margin-bottom:24px}}
+@media(max-width:760px){.welcome4{padding:18px 15px}.welcome4>div{width:100%}.welcome4 h1{font-size:24px;max-width:69%}.welcome4 small{font-size:9px}.welcome4 img{width:15vw;right:8%;top:22%}.welcome4 p{font-size:13px;margin:14px 0}.metrics{gap:10px}.metrics a,.metrics a:last-child{padding:14px 11px}.metrics span{font-size:12px;gap:6px}.metrics big{font-size:24px}.intro h1{font-size:24px}.button,button{min-height:40px}.identity4{min-width:0}article section{min-width:0}.welcome4 .button{font-size:13px}main header{font-size:13px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}

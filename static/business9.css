@@ -1,0 +1,41 @@
+.mobile9{display:none}
+main header{position:relative;gap:14px}
+.profile9{position:relative}
+.profile9 summary,.biz9 summary{cursor:pointer;font-weight:600}
+.profile9 summary{list-style:none;max-width:140px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:white}
+.profile9 div{position:absolute;right:0;top:34px;z-index:20;display:grid;min-width:172px;gap:12px;padding:19px;background:#111924;border:1px solid #293443;border-radius:12px;box-shadow:0 12px 30px #0006}
+.profile9 a,.bell9,.biz9 a,.biz9 small{color:var(--accent9)}
+.biz9{display:grid;gap:17px;min-width:0}
+.biz9 .intro{margin:0}
+.biz9 h1{margin:3px 0;font-size:34px}
+.biz9 h2{margin:4px 0 8px;font-size:21px}
+.biz9 section{padding:23px;overflow-wrap:anywhere}
+.biz9 p{margin:5px 0;color:#a9b8ce}
+.biz9 small{letter-spacing:.11em;text-transform:uppercase;font-weight:650;font-size:11px}
+.biz9 form{display:grid;gap:14px;margin-top:15px;max-width:660px}
+.biz9 form button{justify-self:start}
+.biz9 input[type=color]{height:46px}
+.biz9 input[type=checkbox]{width:18px;height:18px}
+.biz9 textarea{padding:13px;min-height:110px;font-size:15px}
+.line9,.tiles9{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.tiles9 section{flex:1 1 160px}
+.tiles9 h2{font-size:30px}
+.line9{padding:16px 0;border-top:1px solid #242e3e;margin-top:12px;justify-content:space-between}
+.line9 form{margin:0}
+.line9 p{font-size:13px}
+.biz9 .balance9{background:radial-gradient(ellipse at 90% 140%,#144b90,transparent 65%),linear-gradient(115deg,#0a1421,#0c1c37);padding:30px;border-color:#264366}
+.balance9 h1{font-size:43px}.balance9 a{margin-top:20px}
+.bars9{height:195px;display:flex;align-items:end;gap:2%;margin:22px 0 30px;background:repeating-linear-gradient(0deg,#263141 0 1px,transparent 1px 25%)}
+.bars9 div{position:relative;display:flex;align-items:end;height:100%;flex:1;min-width:0}
+.bars9 i{display:block;mask:none;width:100%;border-radius:6px 6px 0 0;background:linear-gradient(var(--accent9),#1852bb);transform-origin:bottom;animation:grow9 .55s ease}
+@keyframes grow9{from{transform:scaleY(0)}}
+.bars9 small{position:absolute;bottom:-24px;color:#a6b6ce;font-size:10px}
+.bars9 div:is(:focus,:hover):after{position:absolute;bottom:70%;left:50%;transform:translateX(-50%);content:attr(title);white-space:nowrap;background:#172e50;padding:8px;z-index:1;border-radius:6px}
+.reply9{background:#0a101a;padding:13px 17px;border-left:2px solid var(--accent9);margin:14px 0}
+.reply9 p{white-space:pre-wrap}
+#plot9{width:100%;max-width:660px}.biz9 .row{flex-wrap:wrap}
+#sample9.loading{height:22px;background:linear-gradient(90deg,#162134,#253952,#162134);background-size:200%;animation:load9 1s infinite}
+@keyframes load9{to{background-position:-200%}}
+@media(min-width:1000px){body.fold9 aside{display:none}body.fold9 main{margin:0}}
+@media(max-width:999px){#fold9,.profile9,main header .jump span{display:none}main header{gap:8px}.bell9{white-space:nowrap;font-size:12px}main article{padding-bottom:96px}.mobile9{display:flex;justify-content:space-around;position:fixed;bottom:0;left:0;right:0;border-top:1px solid #263144;padding:17px 6px calc(17px + env(safe-area-inset-bottom));background:#0c111bf7;z-index:1}.mobile9 a{font-size:13px;color:#c8d4e6}.biz9 section{padding:15px}.biz9 h1{font-size:28px}.biz9 form>*{min-width:0;max-width:100%}.biz9 .intro small{font-size:9px}.biz9 .intro{gap:6px}.biz9 .intro .button{padding:7px;font-size:12px}}
+@media(prefers-reduced-motion:reduce){.bars9 i,#sample9.loading{animation:none}}

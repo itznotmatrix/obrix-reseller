@@ -1,0 +1,15 @@
+.entry .showcase{background:radial-gradient(ellipse at 50% 43%,#0d427b 0%,#081e3a 32%,#060e1b 69%)}
+.entry .showcase:before{background:radial-gradient(#81c7ff42 1px,transparent 1.2px) 0 0/24px 24px;mask-image:radial-gradient(ellipse at 50% 45%,black,transparent 68%)}
+.orbit8{position:relative;display:grid;place-items:center;margin:54px 0 18px;height:clamp(210px,42vh,460px);isolation:isolate}
+.orbit8>div{width:min(11vw,19vh);aspect-ratio:1;position:relative}
+.orbit8 img{width:100%;border-radius:50%;box-shadow:0 12px 50px #008cff66}
+.orbit8:after,.orbit8:before,.orbit8>div:before{content:'';position:absolute;z-index:-1;border:1px solid #51baff6e;border-radius:50%;width:76%;height:50%;transform:rotate(-19deg);background:radial-gradient(circle at 98% 36%,#8ceeff 0 3px,#13b8ff60 4px,transparent 11px)}
+.orbit8:after{transform:rotate(19deg);width:63%;border-color:#86bbff42}
+.orbit8>div:before{inset:-24%;width:auto;height:auto;border:1px dashed #69bcff75}
+@media(prefers-reduced-motion:no-preference){.orbit8>div:before{animation:spin8 48s linear infinite}.orbit8 img{animation:float7 5s ease-in-out infinite alternate}@keyframes spin8{to{transform:rotate(341deg)}}}
+.security8{display:grid;gap:16px;margin-bottom:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));align-items:start}
+.security8 summary{cursor:pointer;color:#74c4ff;font-weight:550;padding:11px 0;border-top:1px solid #283242}
+.security8 form{display:grid;gap:15px;padding:10px 0}
+.security8 input{width:100%;min-width:0}
+section.security8.login{display:block;max-width:430px;margin:8vh auto;padding:26px}
+.security8 code{overflow-wrap:anywhere;user-select:all}

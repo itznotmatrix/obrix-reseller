@@ -1,0 +1,29 @@
+.welcome4.reseller5{background:radial-gradient(ellipse at 85% 75%,#123f7d,transparent 57%),linear-gradient(110deg,#081423,#061124);padding-block:25px 29px}
+.reseller5 h1{margin-bottom:7px;letter-spacing:-.04em}
+.reseller5 .summary6{font-size:14px;font-weight:470;color:#c7d8ed;margin:0 0 21px}
+.summary6 span{color:#6c98c6;margin:0 5px}
+.welcome4.reseller5 img{outline:none;box-shadow:0 8px 40px #097bff40;right:12%;width:clamp(72px,8vw,100px)}
+.reseller5:after{inset:22% -4% -7% 27%;opacity:.8}
+.link6,#wait6:not(:empty){padding:14px 16px;border-radius:10px;border:1px solid #244267;background:#101f35;overflow-wrap:anywhere;color:#cfe6ff;margin-block:15px}
+.link6 p{margin-block:7px;font-size:14px}
+.identity4 .dc4{margin-bottom:8px}
+tbody tr{transition:background .18s}
+tbody tr:hover,tbody tr:focus-within{background:#111e2f}
+tbody tr button{padding:8px 12px}
+@media(prefers-reduced-motion:no-preference){
+.metrics a{animation:reveal6 .32s ease-out backwards}
+.metrics a:nth-child(2){animation-delay:45ms}.metrics a:nth-child(3){animation-delay:90ms}.metrics a:nth-child(4){animation-delay:135ms}
+dialog[open],.link6,.toast{animation:reveal6 .22s ease-out}
+@keyframes reveal6{from{opacity:0;transform:translateY(7px)}}
+aside a i,.metrics i,.button span,button i,.next a{transition:transform .2s ease,color .2s}
+aside a:hover i,.metrics a:hover i{transform:scale(1.12);color:#64c5ff}
+button[data-open=new]:hover i{transform:rotate(90deg)}
+.actions5 .button:hover span{transform:translate(2px,-2px)}
+.next a:hover{transform:translateX(3px)}
+.reseller5:before{background:radial-gradient(240px circle at var(--mx,80%) var(--my,65%),#2688ff30,transparent),radial-gradient(#98caff51 .85px,transparent 1px) 0 0/22px 22px}
+}
+@media(max-width:680px){
+.welcome4.reseller5 img{width:14vw;right:7%;top:21%}
+.reseller5 .summary6{font-size:12px;margin:12px 0 16px}
+.summary6 span{margin:0 2px}
+}

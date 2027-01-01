@@ -1,0 +1,55 @@
+.entry .showcase,.welcome4.reseller5{background:radial-gradient(ellipse at 78% 42%,#113e75,transparent 57%),linear-gradient(115deg,#071323 27%,#081d3d)}
+.entry .showcase{background:radial-gradient(ellipse at 50% 43%,#113561,transparent 54%),#060e1b;overflow:hidden}
+.entry .showcase:before,.welcome4.reseller5:before{background:repeating-linear-gradient(115deg,#559eff09 0 1px,transparent 1px 26px);mask-image:none}
+.welcome4.reseller5:after,.scene7:before{content:"";position:absolute;background:url(routes7.svg) center/100% 100% no-repeat;animation:none;inset:-6% -6% -6% 42%;mask-image:linear-gradient(90deg,transparent,black 29%);opacity:.9;pointer-events:none}
+.welcome4.reseller5 img{right:13%;box-shadow:0 0 40px #237cff65;animation:none}
+.scene7{position:relative;display:flex;align-items:center;justify-content:center;gap:17%;height:clamp(205px,39vh,420px);margin:55px 0 14px}
+.scene7:before{inset:0 -10%;mask-image:linear-gradient(90deg,transparent,black 25% 75%,transparent)}
+.scene7 img,.scene7 span{position:relative;width:clamp(75px,7vw,130px);aspect-ratio:1;border-radius:50%;box-shadow:0 9px 48px #176df869}
+.scene7 span,.badge7{background:#5865f2;color:white;display:grid;place-items:center}
+.scene7 span svg{width:58%}
+.entry .inside{width:min(100%,425px)}
+.entry .signin{background:radial-gradient(ellipse at 95% 0%,#101d32,transparent 52%),#0b0e14}
+.identity7{display:flex;align-items:center;gap:13px;padding:17px 14px;margin:21px 0 17px;background:#111926;border:1px solid #29384d;border-radius:13px}
+.identity7>div:not(.badge7){min-width:0;flex:1}
+.identity7 small,.identity7 b{display:block;margin:0;padding:0;text-transform:none;letter-spacing:0;overflow-wrap:anywhere}
+.identity7 small{font-size:12px;color:#98afc9}
+.identity7 b{font-size:15px;color:white;font-weight:560}
+.identity7>span{color:#829bb9}
+.step7{font-size:11px;font-weight:650;letter-spacing:.14em;color:#77b8ff;margin-bottom:9px}
+.badge7{position:relative;border-radius:50%;width:37px;height:37px;flex:none;overflow:hidden}
+.badge7 img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.inside .link6 strong{display:inline;background:none;width:auto;height:auto;border:none;color:#a7ceff}
+.inside .otp7{height:56px;text-align:center;font:600 23px monospace;letter-spacing:.48em;padding-left:.96em;max-width:100%;min-width:0}
+.inside form[action="/oauth/verify"]{margin-top:18px;gap:12px}
+.inside form[action="/oauth/verify"]+form{margin-top:7px}
+aside footer a.account7{padding:3px;min-width:0;flex:1;line-height:1.35;color:#fff}
+.account7>div:last-child,.handle7{white-space:nowrap;min-width:0;text-overflow:ellipsis;overflow:hidden}
+.account7 sub,.handle7{display:block;margin:1px 0;font-size:12px;color:#9eacc3}
+.handle7{color:#85b6ff}
+.filters7{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.filters7 select{width:auto;max-width:100%;margin-right:auto}
+.event7 td:last-child span{display:inline-flex;align-items:center;gap:10px}
+.event7 td:last-child span:before{content:'';width:7px;height:7px;border-radius:50%;background:#5bb7ff;flex:none}
+.event7[data-provider=Security] td:last-child span:before{background:#48d9b5}
+@media(prefers-reduced-motion:no-preference){
+.scene7 img,.scene7 span{animation:float7 6s ease-in-out infinite alternate}
+.scene7 span{animation-delay:-4s}
+@keyframes float7{to{transform:translateY(-8px)}}
+.welcome4.reseller5:after,.scene7:before{animation:flow7 10s ease-in-out infinite alternate}
+@keyframes flow7{to{transform:translateX(-2%) scale(1.07)}}
+.identity7,.event7:not([hidden]){animation:reveal6 .24s ease-out backwards}
+}
+@media(max-width:680px){
+.welcome4.reseller5 img{right:8%}
+.welcome4.reseller5:after{inset:-2% -23% 24% 46%}
+.identity7{gap:9px;flex-wrap:wrap}
+.identity7>div:not(.badge7){flex-basis:65%}
+.identity7>span{width:37px;text-align:center;transform:rotate(90deg)}
+.entry .inside h1{font-size:30px}
+.filters7 select{width:100%}
+}
+@media(max-width:680px){
+.identity7{display:grid;grid-template-columns:37px minmax(0,1fr);column-gap:12px;row-gap:14px}
+.identity7>span{grid-column:1}
+}
