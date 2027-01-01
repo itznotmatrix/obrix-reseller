@@ -1,45 +1,112 @@
-# Obrix Cloud — Reseller Panel
+# Obrix.Cloud — Reseller Panel V10
 
-A self-hosted hosting reseller management platform developed
-for Obrix Cloud.
+A hosting reseller management platform developed by Obrix.Cloud.
 
-## Features
+## System Requirements
 
-- Discord OAuth authentication
-- Multi-owner management
-- Two-factor authentication
-- Reseller wallet
-- Revenue and expense analytics
-- Hosting service management
-- Automated provisioning
-- Provider integrations
-- Support ticket system
-- Role-based permissions
-- Invoice generation
-- White-label branding
-- Security and session management
-- Responsive dashboard
+- Ubuntu VPS
+- Root or sudo access
+- Git
+- Python 3
+- Python virtual environment
+- Nginx
 
-## Technology Stack
+## Installation Guide
 
-- Python
-- Flask
-- SQLite
-- JavaScript
-- HTML and CSS
-- Gunicorn
+### 1. Install dependencies
 
-## Version
+```bash
+apt update && apt upgrade -y
+apt install -y git python3 python3-pip python3-venv nginx
+```
 
-V10 — Business Edition
+### 2. Clone the repository
+
+```bash
+git clone https://github.com/itznotmatrix/obrix-reseller.git /opt/obrix-reseller
+cd /opt/obrix-reseller
+```
+
+For private repositories, configure authorized GitHub SSH access first.
+
+### 3. Install the panel
+
+```bash
+ls -la
+```
+
+If a compatible fresh installation script is included, run:
+
+```bash
+bash install.sh
+```
+
+Do not use an upgrade-only installer on a fresh server.
+
+### 4. Configuration
+
+- Configure the panel domain.
+- Configure the required API integrations.
+- Configure environment variables.
+- Configure Nginx and SSL.
+- Keep all credentials private.
+
+## Service Management
+
+Start the panel:
+
+```bash
+systemctl start obrix-reseller
+```
+
+Stop the panel:
+
+```bash
+systemctl stop obrix-reseller
+```
+
+Restart the panel:
+
+```bash
+systemctl restart obrix-reseller
+```
+
+Check status:
+
+```bash
+systemctl status obrix-reseller
+```
+
+View live logs:
+
+```bash
+journalctl -u obrix-reseller -f
+```
+
+## Updating
+
+Back up your configuration and database before updating.
+
+```bash
+cd /opt/obrix-reseller
+git pull
+```
+
+Follow the release-specific upgrade instructions.
 
 ## Security
 
-Keep production credentials, API keys and databases
-outside version control.
+- Never expose API keys.
+- Enable HTTPS.
+- Maintain regular backups.
+- Keep dependencies updated.
 
-## Credits
+## Official Links
 
-Built by Relix Development for Obrix Cloud.
+- Website: https://obrix.cloud
+- Billing: https://obrix.cloud/client
+- GitHub: https://github.com/itznotmatrix/obrix-reseller
 
-Copyright © 2027 Obrix Cloud. All rights reserved.
+---
+
+Developed and maintained by **Obrix.Cloud**.
